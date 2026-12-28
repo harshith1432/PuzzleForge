@@ -1,5 +1,7 @@
 # 🧩 PuzzleForge: AI Crossword Generator
 
+[![CI](https://github.com/harshith1432/PuzzleForge/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/PuzzleForge/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 PuzzleForge is a modern, full-stack web application that allows users to create custom crossword puzzles effortlessly. With a premium glassmorphism UI and a powerful placement algorithm, it turns any word list into a professional-grade puzzle ready for sharing or printing.
 
 ---
